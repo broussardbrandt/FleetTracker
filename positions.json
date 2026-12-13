@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-08T12:43:51Z",
+  "updated": "2026-12-13T03:19:00Z",
   "vessels": {
     "gyre": {
-      "lat": 28.15876,
-      "lon": -15.40768,
+      "lat": 28.1532,
+      "lon": -15.4074,
       "sog": 0,
-      "cog": null,
+      "cog": 86,
       "status": "Moored",
-      "fixTime": "2026-12-08T12:42:20Z",
+      "fixTime": "2026-12-13T03:15:53Z",
       "dest": "LAS PALMAS"
     },
     "nautilus": {
