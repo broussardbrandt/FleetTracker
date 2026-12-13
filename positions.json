@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T03:19:00Z",
+  "updated": "2026-12-13T18:06:14Z",
   "vessels": {
     "gyre": {
       "lat": 28.1532,
@@ -43,12 +43,12 @@
       "note": "Now transmitting on Vanuatu MMSI 577759000; old US MMSI 338100000 is on another vessel."
     },
     "proteus": {
-      "lat": 28.15358,
-      "lon": -15.40741,
+      "lat": 28.15355,
+      "lon": -15.40742,
       "sog": 0,
-      "cog": 0,
+      "cog": 337,
       "status": "Moored",
-      "fixTime": "2026-12-08T12:41:38Z",
+      "fixTime": "2026-12-13T18:06:10Z",
       "dest": "ESLPA"
     }
   }
